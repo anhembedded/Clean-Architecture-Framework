@@ -1,0 +1,8 @@
+[project]
+name = "clean-architecture-framework"
+version = "0.1.0"
+dependencies = []
+
+[tool.pyright]
+include = ["."]
+extraPaths = ["."]
